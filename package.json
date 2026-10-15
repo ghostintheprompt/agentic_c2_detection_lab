@@ -1,0 +1,10 @@
+{
+  "name": "agentic_c2_detection_lab",
+  "version": "1.0.0",
+  "description": "Detection-side lab for GNAW-style agentic C2 behavior patterns",
+  "main": "detector.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "license": "MIT"
+}

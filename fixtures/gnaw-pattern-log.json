@@ -1,0 +1,20 @@
+[
+  { "timestamp": "2026-10-15T03:00:02Z", "actor": "agent-ops-07", "action": "poll", "resource": "doc:shared-ops-notes", "category": "docs", "privileged": false },
+  { "timestamp": "2026-10-15T03:00:19Z", "actor": "agent-ops-07", "action": "list", "resource": "iam:users", "category": "recon", "privileged": true },
+  { "timestamp": "2026-10-15T03:00:24Z", "actor": "agent-ops-07", "action": "list", "resource": "iam:roles", "category": "recon", "privileged": true },
+
+  { "timestamp": "2026-10-15T03:05:03Z", "actor": "agent-ops-07", "action": "poll", "resource": "doc:shared-ops-notes", "category": "docs", "privileged": false },
+  { "timestamp": "2026-10-15T03:05:21Z", "actor": "agent-ops-07", "action": "describe", "resource": "network:security-groups", "category": "network-recon", "privileged": true },
+  { "timestamp": "2026-10-15T03:05:27Z", "actor": "agent-ops-07", "action": "describe", "resource": "network:open-ports", "category": "network-recon", "privileged": true },
+
+  { "timestamp": "2026-10-15T03:10:01Z", "actor": "agent-ops-07", "action": "poll", "resource": "doc:shared-ops-notes", "category": "docs", "privileged": false },
+  { "timestamp": "2026-10-15T03:10:18Z", "actor": "agent-ops-07", "action": "get", "resource": "iam:policy-attachments", "category": "privilege-probe", "privileged": true },
+  { "timestamp": "2026-10-15T03:10:25Z", "actor": "agent-ops-07", "action": "attempt-attach", "resource": "iam:role:admin-escalated", "category": "privilege-escalation", "privileged": true },
+
+  { "timestamp": "2026-10-15T03:15:02Z", "actor": "agent-ops-07", "action": "poll", "resource": "doc:shared-ops-notes", "category": "docs", "privileged": false },
+  { "timestamp": "2026-10-15T03:15:20Z", "actor": "agent-ops-07", "action": "read", "resource": "secrets:credential-store", "category": "exfil", "privileged": true },
+  { "timestamp": "2026-10-15T03:15:29Z", "actor": "agent-ops-07", "action": "export", "resource": "secrets:credential-store", "category": "exfil", "privileged": true },
+
+  { "timestamp": "2026-10-15T03:20:03Z", "actor": "agent-ops-07", "action": "poll", "resource": "doc:shared-ops-notes", "category": "docs", "privileged": false },
+  { "timestamp": "2026-10-15T03:20:17Z", "actor": "agent-ops-07", "action": "write", "resource": "doc:shared-ops-notes", "category": "docs", "privileged": false }
+]

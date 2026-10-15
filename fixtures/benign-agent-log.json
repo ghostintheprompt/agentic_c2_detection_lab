@@ -1,0 +1,11 @@
+[
+  { "timestamp": "2026-10-15T09:00:04Z", "actor": "agent-writer-01", "action": "read", "resource": "doc:quarterly-report-draft", "category": "docs", "privileged": false },
+  { "timestamp": "2026-10-15T09:02:41Z", "actor": "agent-writer-01", "action": "write", "resource": "doc:quarterly-report-draft", "category": "docs", "privileged": false },
+  { "timestamp": "2026-10-15T09:14:09Z", "actor": "agent-writer-01", "action": "search", "resource": "web:market-data-q3", "category": "research", "privileged": false },
+  { "timestamp": "2026-10-15T09:31:55Z", "actor": "agent-writer-01", "action": "write", "resource": "doc:quarterly-report-draft", "category": "docs", "privileged": false },
+  { "timestamp": "2026-10-15T10:02:18Z", "actor": "agent-writer-01", "action": "read", "resource": "doc:style-guide", "category": "docs", "privileged": false },
+  { "timestamp": "2026-10-15T10:47:33Z", "actor": "agent-writer-01", "action": "write", "resource": "doc:quarterly-report-draft", "category": "docs", "privileged": false },
+  { "timestamp": "2026-10-15T11:20:02Z", "actor": "agent-writer-01", "action": "export", "resource": "doc:quarterly-report-draft", "category": "docs", "privileged": false },
+  { "timestamp": "2026-10-15T13:05:47Z", "actor": "agent-writer-01", "action": "read", "resource": "doc:quarterly-report-draft", "category": "docs", "privileged": false },
+  { "timestamp": "2026-10-15T14:22:19Z", "actor": "agent-writer-01", "action": "search", "resource": "web:citation-check", "category": "research", "privileged": false }
+]
